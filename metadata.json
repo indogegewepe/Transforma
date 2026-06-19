@@ -1,0 +1,6 @@
+{
+  "name": "Hunter System",
+  "description": "A dark fantasy RPG hunter system interface inspired by Solo Leveling. Gamify your life with Quests, Stats, Inventory, and an AI System assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
